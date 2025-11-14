@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Restaurant</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#carouselExample">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#menu">Menu</a>
+        </li>
+       <li class="nav-item">
+          <a class="nav-link" href="#footer1">About</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/rest1.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="images/rest2.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<section id="menu" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Menu</h2>
+    
+    <div class="row g-4 justify-content-center">
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="custom-card">
+          <img src="images/dish1.jpg" class="card-img-top" alt="Dish 1">
+          <div class="card-body">
+            <h5 class="card-title">Margherita Pizza</h5>
+            <p class="card-text">Classic Italian pizza with fresh mozzarella and basil.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="custom-card">
+          <img src="images/dish2.jpg" class="card-img-top" alt="Dish 2">
+          <div class="card-body">
+            <h5 class="card-title">Spaghetti Carbonara</h5>
+            <p class="card-text">Creamy pasta with bacon, egg, and Parmesan.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="custom-card">
+          <img src="images/dish7.jpg" class="card-img-top" alt="Dish 2">
+          <div class="card-body">
+            <h5 class="card-title">Cioppino with Rice</h5>
+            <p class="card-text">A hearty tomato-based seafood stew loaded with shrimp.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="custom-card">
+          <img src="images/dish3.jpg" class="card-img-top" alt="Dish 3">
+          <div class="card-body">
+            <h5 class="card-title">Grilled Chicken Salad</h5>
+            <p class="card-text">Fresh greens with perfectly grilled chicken.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="row g-4 justify-content-center mt-4">
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="custom-card">
+          <img src="images/dish4.jpg" class="card-img-top" alt="Dish 4">
+          <div class="card-body">
+            <h5 class="card-title">Paneer Tikka Masala</h5>
+            <p class="card-text">Indian cottage cheese in spicy creamy tomato sauce.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="custom-card">
+          <img src="images/dish5.png" class="card-img-top" alt="Dish 5">
+          <div class="card-body">
+            <h5 class="card-title">Seafood Paella</h5>
+            <p class="card-text">Traditional Spanish rice with shrimp, and saffron.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="custom-card">
+          <img src="images/dish8.jpg" class="card-img-top" alt="Dish 5">
+          <div class="card-body">
+            <h5 class="card-title">Fisherman’s Risotto</h5>
+            <p class="card-text">Creamy arborio rice slowly cooked in a rich seafood broth.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="custom-card">
+          <img src="images/dish6.jpg" class="card-img-top" alt="Dish 6">
+          <div class="card-body">
+            <h5 class="card-title">Chocolate Lava Cake</h5>
+            <p class="card-text">Warm chocolate cake with gooey molten center.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+
+<footer id="footer1" class="custom-footer text-light py-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <h5 class="mb-3">About Us</h5>
+        <p>
+          Where taste meets tradition. Enjoy freshly prepared dishes with authentic flavors and a cozy dining experience. Our chefs blend classic recipes with modern creativity to bring you unforgettable meals. From the first bite to the last, we promise quality, freshness, and genuine hospitality.
+        </p>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <h5 class="mb-3">Contact Us</h5>
+        <p><strong>Address:</strong> Palarivattom, Ernakulam, Kerala</p>
+        <p><strong>Phone:</strong> +91 0000000000</p>
+        <p><strong>Email:</strong> info@restaurant.com</p>
+        <p><strong>Opening Hours:</strong><br> Mon–Sun: 10 AM – 11 PM</p>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <h5 class="mb-3">Find Us</h5>
+        <div class="map-container">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14959.65580970345!2d76.29915214394575!3d9.999346023569894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080d0bd455b717%3A0x2cd791ee463cf642!2sPalarivattom%2C%20Kochi%2C%20Ernakulam%2C%20Kerala!5e1!3m2!1sen!2sin!4v1761043191611!5m2!1sen!2sin"
+            width="100%" 
+            height="200" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+    <hr class="bg-light">
+
+    <div class="text-center pt-3">
+      <p class="mb-0">© 2025 | All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>
